@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CGPG/CGPG.csproj" />
+  <Project Path="MusicMetaMod\MusicMetaMod.csproj" Type="Classic C#" />
+</Solution>
